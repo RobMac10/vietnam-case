@@ -9,6 +9,7 @@
     finding: document.getElementById('finding'),
     sleuth: document.getElementById('sleuth')
   };
+  Object.keys(panels).forEach(function (k) { if (!panels[k]) delete panels[k]; });
   var aliases = {
     diary: 'notebook',
     letter: 'notebook',
